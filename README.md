@@ -1,6 +1,6 @@
-# Youpou Unity
+# AssetDexter — Unity
 
-Projeto Unity simples em C# para demonstração. O repositório agora contém o projeto Unity na raiz.
+Projeto Unity simples em C# para demonstração. O repositório contém o projeto Unity na raiz.
 
 ## Abrir e executar
 
@@ -12,4 +12,4 @@ Projeto Unity simples em C# para demonstração. O repositório agora contém o 
 
 A cena é gerada localmente pelo Editor e salva em `Assets/Scenes/YoupouDemo.unity`. Nenhum pacote ou asset externo é necessário.
 
-O app anterior em TypeScript foi substituído no branch `main`. A cópia anterior está preservada no branch [`backup/pre-unity-20261215`](https://github.com/literaturee/youpou/tree/backup/pre-unity-20261215).
+O app anterior em TypeScript foi substituído no branch `main`. A cópia anterior está preservada na branch [`backup/pre-unity-20261215`](https://github.com/literaturee/assetdexter/tree/backup/pre-unity-20261215).
